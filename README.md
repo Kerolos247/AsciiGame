@@ -77,4 +77,4 @@ Enjoy playing Shadow Ascend!
 Shooting sound effects
 Jump sound effects
 Enemy attack sounds
-Animated ASCII characters and gameplay عاوزك تعرض ال صور دي فقط دون التغيير في اي وصف من الكلام يكوون زي ما هو بالظبط
+Animated ASCII characters and gameplay 
